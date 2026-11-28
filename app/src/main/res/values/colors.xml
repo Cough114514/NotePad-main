@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 纯黑 + 深灰卡片 Palette -->
+<resources>
+    <color name="colorPrimary">#FFFFFF</color>
+    <color name="colorPrimaryDark">#BDBDBD</color>
+    <color name="colorAccent">#FFFFFF</color>
+    <color name="colorWindowBg">#000000</color>          <!-- 纯黑页面背景 -->
+    <color name="colorCardBg">#222222</color>           <!-- 深灰卡片 -->
+    <color name="colorCardStroke">#333333</color>
+    <color name="colorCardPressed">#2E2E2E</color>
+    <color name="colorTextPrimary">#FFFFFF</color>
+    <color name="colorTextSecondary">#AAAAAA</color>
+    <color name="colorIconTint">#FFFFFF</color>
+</resources>

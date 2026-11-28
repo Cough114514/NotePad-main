@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 新建笔记 -->
+    <item android:id="@+id/menu_add"
+          android:icon="@drawable/ic_menu_compose"
+          android:title="@string/menu_add"
+          android:alphabeticShortcut='a'
+          android:showAsAction="always" />
+    <!-- 粘贴 -->
+    <item android:id="@+id/menu_paste"
+          android:icon="@drawable/ic_menu_compose"
+          android:title="@string/menu_paste"
+          android:alphabeticShortcut='p' />
+    <!-- 搜索 -->
+    <item android:id="@+id/menu_search"
+          android:title="@string/menu_search"
+          android:alphabeticShortcut='s'
+          android:showAsAction="ifRoom|collapseActionView"
+          android:actionViewClass="android.widget.SearchView" />
+    <!-- 排序 -->
+    <item android:id="@+id/menu_sort"
+          android:title="@string/menu_sort"
+          android:alphabeticShortcut='o' />
+</menu>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 编辑器卡片：深色底 + 圆角 + 淡灰描边 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/colorCardBg" />
+    <stroke android:width="0.5dp" android:color="@color/colorCardStroke" />
+    <corners android:radius="8dp" />
+</shape>

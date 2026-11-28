@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 深色编辑器：外深灰容器 + 内深色卡片 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/colorWindowBg"
+    android:padding="12dp">
+
+    <view
+        class="com.example.android.notepad.NoteEditor$LinedEditText"
+        android:id="@+id/note"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/note_editor_bg"
+        android:padding="16dp"
+        android:scrollbars="vertical"
+        android:gravity="top"
+        android:textSize="20sp"
+        android:textColor="@color/colorTextPrimary"
+        android:capitalize="sentences" />
+
+</LinearLayout>
